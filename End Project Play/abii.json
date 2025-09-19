@@ -1,0 +1,47 @@
+{
+    "urls": {
+      "home": "https://www.saucedemo.com/",
+      "login": "https://www.saucedemo.com/",
+      "cart": "https://www.saucedemo.com/cart.html",
+      "checkout": "https://www.saucedemo.com/checkout-step-one.html",
+      "checkoutComplete": "https://www.saucedemo.com/checkout-complete.html"
+    },
+    "texts": {
+      "usernamePlaceholder": "Username",
+      "passwordPlaceholder": "Password",
+      "loginButtonText": "Login",
+      "sortBy": "Product sorting",
+      "addToCart": "Add to cart",
+      "checkoutButtonText": "Checkout",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "postalCode": "Postal Code",
+      "continueButton": "Continue",
+      "finishButton": "Finish",
+      "backToProductsButton": "Back to Products",
+      "openMenuButton": "Open Menu",
+      "aboutLink": "About",
+      "logoutLink": "Logout"
+    },
+    "roles": {
+      "usernameInput": "[data-test='username']",
+      "passwordInput": "[data-test='password']",
+      "loginButton": "[data-test='login-button']",
+      "productSort": "[data-test='product-sort-container']",
+      "addToCartBackpack": "[data-test='add-to-cart-sauce-labs-backpack']",
+      "addToCartBikeLight": "[data-test='add-to-cart-sauce-labs-bike-light']",
+      "addToCartBoltTShirt": "[data-test='add-to-cart-sauce-labs-bolt-t-shirt']",
+      "shoppingCartLink": "[data-test='shopping-cart-link']",
+      "checkoutButton": "[data-test='checkout']",
+      "firstNameInput": "[data-test='firstName']",
+      "lastNameInput": "[data-test='lastName']",
+      "postalCodeInput": "[data-test='postalCode']",
+      "continueButton": "[data-test='continue']",
+      "finishButton": "[data-test='finish']",
+      "backToProductsButton": "[data-test='back-to-products']",
+      "openMenuButton": "[data-test='open-menu-button']",
+      "aboutSidebarLink": "[data-test='about-sidebar-link']",
+      "logoutSidebarLink": "[data-test='logout-sidebar-link']"
+    }
+  }
+ 

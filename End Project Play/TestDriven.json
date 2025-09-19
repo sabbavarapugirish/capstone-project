@@ -1,0 +1,31 @@
+{
+    "urls": {
+      "orangeHRMLogin": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "admin": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewAdminModule",
+      "pim": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList"
+    },
+    "texts": {
+      "usernamePlaceholder": "username",
+      "passwordPlaceholder": "password",
+      "searchPlaceholder": "Type for hints...",
+      "adminSearchText": "Ranga Akunuri",
+      "employeeSearchText": "A8DCo 4Ys 010Z",
+      "employeeId": "12345",
+      "jobTitle": "Freelance",
+      "status": "Enabled",
+      "department": "OrangeHRM",
+      "role": "Account Assistant"
+    },
+    "roles": {
+      "loginButton": "Login",
+      "adminLink": "Admin",
+      "adminDropdown": "Admin",
+      "pimLink": "PIM",
+      "searchButton": "Search",
+      "enabledOption": "Enabled",
+      "freelanceOption": "Freelance",
+      "accountAssistantOption": "Account Assistant",
+      "orangeHRMOption": "OrangeHRM"
+    }
+  }
+  
